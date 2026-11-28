@@ -10,6 +10,7 @@
 		{"id":"7e0fefc7aec34aaa","type":"text","text":"[[Kalyths Backstory]]","x":-327,"y":-1005,"width":250,"height":60},
 		{"id":"d8b71de1b5c26248","type":"file","file":"PNG's/Boris.png","x":249,"y":-927,"width":400,"height":225},
 		{"id":"0af1fcf686df83fd","type":"text","text":"[[Backstory NPC's.canvas]]","x":-324,"y":-737,"width":250,"height":60},
+		{"id":"c906599856f0127e","type":"text","text":"Kalyth prayed to Famis and explained why everyone who has sinned deserves to die. Everyone has sinned and they Famis demands justice against those who have broken the cycle.","x":-820,"y":420,"width":391,"height":120,"color":"#ffffff"},
 		{"id":"d9fdaa87ccd82e8e","type":"text","text":"#Kalyth","x":-324,"y":-544,"width":250,"height":60},
 		{"id":"9cd2da3e0f3bbc08","type":"text","text":"Boris and Todd are soldiers who worked for Renthial Shardcaller during the gala. - [[Side NPC's & Side Villians.canvas]]\n\nThey told Kalyth, that they do not know what she did and that the only thing related to Kalyth in the paper is that she committed treason against Astelrath and her people.","x":1268,"y":-1072,"width":369,"height":194},
 		{"id":"3df38e5bbf948ad1","type":"text","text":"Notes","x":752,"y":-1005,"width":250,"height":60},
@@ -29,7 +30,8 @@
 		{"id":"8e4f45721446d9c1","type":"text","text":"God of Justice, Honour and Glory","x":1268,"y":-258,"width":250,"height":60,"color":"2"},
 		{"id":"01ebfca7fb515e5f","type":"text","text":"Medicus","x":1018,"y":48,"width":250,"height":60,"color":"#484141"},
 		{"id":"6a10ba227d87f83b","type":"text","text":"Famis saw a brief flicker of  Tal'krizzar, the Crimson Predator soul. The soul was of bloody crimson, a few moments after its death, his soul vanished. The Crimson Legion do not follow the same cycle as we do. Possible having their own plane where their soul resides. - They do have their own plane\n\nFamis has apparently unleashed a devastating catastrophe on the south of Vurastis. [[Doctor Teledonis.png]] told Kalyth this was what happened. - [[Fey're, Related Characters.canvas]]","x":-369,"y":179,"width":420,"height":265,"color":"#ffffff"},
-		{"id":"c906599856f0127e","x":-820,"y":420,"width":391,"height":120,"color":"#ffffff","type":"text","text":"Kalyth prayed to Famis and explained why everyone who has sinned deserves to die. Everyone has sinned and they Famis demands justice against those who have broken the cycle."}
+		{"id":"2c5664155075bbf2","x":-757,"y":778,"width":250,"height":60,"type":"text","text":"(Random DM ramblings)"},
+		{"id":"4b98ad95c3ef2940","x":-307,"y":798,"width":358,"height":182,"type":"text","text":"*You just... Get a feeling... This war will kill countless sinners, won't it? It will give nature its wake up call too... Why... Prevent it? When they folly of man shall bring itself?* -Atelrath and Akweriath declaring war on Antreath"}
 	],
 	"edges":[
 		{"id":"6ba63a13e11f3193","fromNode":"01ebfca7fb515e5f","fromSide":"top","toNode":"238a94780ef13717","toSide":"bottom"},
@@ -58,6 +60,8 @@
 		{"id":"648042a8ab50e0cc","fromNode":"d8b71de1b5c26248","fromSide":"right","toNode":"c1a59d80b6e75f9b","toSide":"left"},
 		{"id":"de44a38f305c1d3b","fromNode":"d8b71de1b5c26248","fromSide":"right","toNode":"3df38e5bbf948ad1","toSide":"left"},
 		{"id":"cfb752bd41ea34c4","fromNode":"3df38e5bbf948ad1","fromSide":"right","toNode":"9cd2da3e0f3bbc08","toSide":"left"},
-		{"id":"7d9dfbde240553e8","fromNode":"6a10ba227d87f83b","fromSide":"left","toNode":"c906599856f0127e","toSide":"top"}
+		{"id":"7d9dfbde240553e8","fromNode":"6a10ba227d87f83b","fromSide":"left","toNode":"c906599856f0127e","toSide":"top"},
+		{"id":"2cc334b5fe4fc794","fromNode":"c906599856f0127e","fromSide":"bottom","toNode":"2c5664155075bbf2","toSide":"top"},
+		{"id":"d7c9a308ee5b3b80","fromNode":"2c5664155075bbf2","fromSide":"right","toNode":"4b98ad95c3ef2940","toSide":"left"}
 	]
 }
