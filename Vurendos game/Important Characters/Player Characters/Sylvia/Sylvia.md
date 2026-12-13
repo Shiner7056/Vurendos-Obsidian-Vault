@@ -39,3 +39,5 @@ The person who hired Sylvia as Renthiel Shardcaller - [[Side NPC's & Side Villia
 -Al el nan al megil thháth mákês al kníghthlas al al sôûl thháth vêárs al yûsthly
 Translation:
 -It is not the sword that makes the knight, but the soul that bears it justly
+
+https://docs.google.com/document/d/1oNN2MwVcHS827Ev1zdw6tQndoJ2Cd2qkhdyn0CuwVgA/edit?usp=sharing - Potential questions RP document
