@@ -16,7 +16,7 @@
 		{"id":"d86705d29fd4da11","type":"text","text":"","x":1349,"y":-276,"width":250,"height":60,"color":"1"},
 		{"id":"34d515237b34258d","type":"file","file":"PNG's/Bone Necromancer Devil - Shapechange.png","x":1505,"y":-537,"width":320,"height":193},
 		{"id":"1194471f3e68dbd2","type":"text","text":"Spine Devil","x":610,"y":-540,"width":250,"height":60,"color":"1"},
-		{"id":"a983079c43a9ec51","type":"text","text":"","x":610,"y":-344,"width":250,"height":60,"color":"1"},
+		{"id":"a983079c43a9ec51","type":"text","text":"Bone Necromancer Devil","x":610,"y":-344,"width":250,"height":60,"color":"1"},
 		{"id":"dc4fb6351e2e5943","type":"file","file":"PNG's/SpineDevil.png","x":906,"y":-611,"width":127,"height":203},
 		{"id":"a9d85e46ec6a800b","type":"text","text":"Ice Devil","x":210,"y":-540,"width":250,"height":60,"color":"1"},
 		{"id":"464bbe2e2fd2f715","type":"text","text":"Malthiravax","x":-424,"y":-540,"width":250,"height":60,"color":"1"},
