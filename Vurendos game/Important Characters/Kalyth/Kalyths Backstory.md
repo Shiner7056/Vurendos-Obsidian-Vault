@@ -28,7 +28,7 @@ Then the screaming began.
 
 Steel clashed outside the wagon, accompanied by the heavy thrum of beating wings. Shadows flickered across the wagon walls as the Order of Scales engaged, their movements swift and coordinated.
 
-The wagon door flew open as a man in rugged armor lunged inside, a scarf pulled tight over the lower half of his face. The royal guard reacted instantly. The two grappled in the cramped space, the guard driving the bandit back with a brutal kick that sent him tumbling from the cart.
+The wagon door flew open as a man in rugged armour lunged inside, a scarf pulled tight over the lower half of his face. The royal guard reacted instantly. The two grappled in the cramped space, the guard driving the bandit back with a brutal kick that sent him tumbling from the cart.
 
 There was no time to breathe.
 
